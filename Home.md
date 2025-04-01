@@ -1,10 +1,10 @@
 Documentação do Projeto
 
-1. Apresentação do Projeto
+Apresentação do Projeto
 
 A Plataforma para Estudantes é um sistema projetado para auxiliar alunos no gerenciamento de suas atividades acadêmicas. Seu objetivo é oferecer uma interface intuitiva que permita organização de tarefas, acompanhamento de desempenho e acesso a materiais de apoio. A motivação para o desenvolvimento desse projeto é proporcionar uma experiência integrada e eficiente, facilitando o aprendizado e melhorando a produtividade dos estudantes.
 
-2. Entendimento do Negócio
+Entendimento do Negócio
 
 Contexto:
 
@@ -26,9 +26,9 @@ Fornecer um sistema acessível e fácil de usar para estudantes e professores.
 
 Possibilitar o compartilhamento de materiais e interação entre os usuários.
 
-3. Requisitos
+Requisitos
 
-3.1 Requisitos Funcionais
+Requisitos Funcionais
 
 O sistema deve:
 
@@ -42,7 +42,7 @@ Oferecer um painel de acompanhamento de desempenho acadêmico.
 
 Possibilitar a interação entre estudantes e professores por meio de mensagens ou fóruns.
 
-3.2 Requisitos Não Funcionais
+Requisitos Não Funcionais
 
 O sistema deve:
 
