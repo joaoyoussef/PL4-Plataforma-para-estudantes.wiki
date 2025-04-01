@@ -30,33 +30,37 @@ Possibilitar o compartilhamento de materiais e interação entre os usuários.
 
 3.1 Requisitos Funcionais
 
-O sistema deve permitir o cadastro de usuários (estudantes e professores).
+O sistema deve:
 
-O sistema deve possibilitar a criação e organização de tarefas e compromissos acadêmicos.
+Permitir o cadastro de usuários (estudantes e professores).
 
-O sistema deve permitir o upload e compartilhamento de materiais de estudo.
+Possibilitar a criação e organização de tarefas e compromissos acadêmicos.
 
-O sistema deve oferecer um painel de acompanhamento de desempenho acadêmico.
+Permitir o upload e compartilhamento de materiais de estudo.
 
-O sistema deve possibilitar a interação entre estudantes e professores por meio de mensagens ou fóruns.
+Oferecer um painel de acompanhamento de desempenho acadêmico.
+
+Possibilitar a interação entre estudantes e professores por meio de mensagens ou fóruns.
 
 3.2 Requisitos Não Funcionais
 
-O sistema deve estar disponível 24 horas por dia, garantindo acessibilidade a qualquer momento.
+O sistema deve:
 
-O sistema deve possuir uma interface responsiva, adaptável para diferentes dispositivos (computadores, tablets e smartphones).
+Estar disponível 24 horas por dia, garantindo acessibilidade a qualquer momento.
 
-O sistema deve garantir segurança e privacidade dos dados dos usuários por meio de criptografia.
+Possuir uma interface responsiva, adaptável para diferentes dispositivos (computadores, tablets e smartphones).
 
-O sistema deve ter um tempo de resposta inferior a 2 segundos em ações críticas como login e cadastro de tarefas.
+Garantir segurança e privacidade dos dados dos usuários por meio de criptografia.
 
-4. Design da Solução (não preencher)
+Ter um tempo de resposta inferior a 2 segundos em ações críticas como login e cadastro de tarefas.
 
-5. Implementação (não preencher)
+4. Design da Solução 
 
-6. Testes e Validação (não preencher)
+5. Implementação 
 
-7. Instruções de Uso (não preencher)
+6. Testes e Validação 
 
-8. Considerações Finais (não preencher)
+7. Instruções de Uso 
+
+8. Considerações Finais 
 
